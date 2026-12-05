@@ -39,7 +39,7 @@ helm install paperless oci://ghcr.io/dominik-ba/charts/paperless \
 
 ### Prerequisites
 
-1. Kubernetes cluster with Helm 3.x
+1. Kubernetes cluster with Helm 3.x or 4.x
 2. Storage provisioner (StorageClass) or pre-created PV/PVC for data persistence
 3. For secrets: either create a Secret externally, or set `secrets.create=true`
 
