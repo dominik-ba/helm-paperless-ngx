@@ -42,7 +42,7 @@ postgresql:
   image:
     registry: registry-1.docker.io
     repository: bitnami/postgresql
-    tag: "latest@sha256:d80128c86146ef35185682c08594b560cbb0dab39a3feabedffa820e1b54687c"
+    tag: "latest@sha256:c5c2e2bddd4547517ad9c67eea9ac60066b259b56402ba40d162182ab552b442"
 
   enabled: true
   createSecret: true
@@ -99,7 +99,7 @@ redis:
   image:
     registry: registry-1.docker.io
     repository: bitnami/redis
-    tag: "latest@sha256:59078af5aec997137eb95f34fed376487b471e05c9a244c2812a13598c434950"
+    tag: "latest@sha256:4a21b8e5da36576f6248c919b54cca4ed4eb562f0c41de39eaacc4990ab968b4"
   enabled: true
   # For production, configure authentication and resources:
   auth:
