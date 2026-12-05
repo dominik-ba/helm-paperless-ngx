@@ -99,7 +99,7 @@ redis:
   image:
     registry: registry-1.docker.io
     repository: bitnami/redis
-    tag: "latest@sha256:4a21b8e5da36576f6248c919b54cca4ed4eb562f0c41de39eaacc4990ab968b4"
+    tag: "latest@sha256:13874a0f153d1c0b36e9ddd14dfdb4d9828cf5d0d9d62fc7c3ba659928dc3058"
   enabled: true
   # For production, configure authentication and resources:
   auth:
