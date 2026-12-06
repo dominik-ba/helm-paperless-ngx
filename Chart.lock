@@ -4,6 +4,6 @@ dependencies:
   version: 18.12.32
 - name: redis
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 28.3.18
-digest: sha256:181a89b948ea06da49089c9a6e2a23f08c697d7f2f488762b318b562ed8a4660
-generated: "2026-12-06T02:40:09.164854694Z"
+  version: 28.3.19
+digest: sha256:a1a23ea5cf1e1dcc341527dd3eba4a230d6b9b7f7ec7c21baeb3a404dd45f6aa
+generated: "2026-12-06T05:45:07.404190938Z"
